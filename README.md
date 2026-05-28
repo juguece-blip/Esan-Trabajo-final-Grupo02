@@ -5,6 +5,12 @@ Clasificación predictiva de ejecución presupuestaria de Empresas de Tratamient
 
 ---
 
+## 📖 Fuente de datos
+
+**SIAF-SP / Ministerio de Economía y Finanzas — Perú**
+Dataset de ejecución presupuestaria de Empresas de Tratamiento y Saneamiento (ETES), año fiscal 2025.
+
+---
 ## 📋 Descripción del proyecto
 
 Este repositorio implementa un pipeline completo de Machine Learning sobre el dataset de gastos ETES 2025 (78,588 registros · 51 variables · fuente: SIAF-SP / MEF Perú). El objetivo es clasificar cada ítem presupuestario como **Gasto ALTO** (≥ mediana S/ 1,907) o **Gasto BAJO**, permitiendo anticipar el comportamiento de ejecución antes del cierre fiscal.
@@ -127,19 +133,13 @@ resumen_predicciones.csv
 comparativa_modelos.csv
 ```
 
----
 
-## 📖 Fuente de datos
-
-**SIAF-SP / Ministerio de Economía y Finanzas — Perú**
-Dataset de ejecución presupuestaria de Empresas de Tratamiento y Saneamiento (ETES), año fiscal 2025.
-
----
 
 ## 📄 Licencia
 
 MIT License — libre uso académico y comercial con atribución.
 
+---
 
 ## 📋 Autores
 - CHONATI VARGAS JONATHAN CHRISS
